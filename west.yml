@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: Apache-2.0
+
+manifest:
+  remotes:
+    - name: upstream
+      url-base: https://github.com/zephyrproject-rtos
+
+  projects:
+    - name: zephyr
+      remote: upstream
+      # Commit where usbh and usbd capabilities were merged
+      revision: 471d908f5475a218ec08d784242330b302530279
+      import:
+        name-allowlist:
+          - hal_espressif
+          - hal_xtensa
+
+  self:
+    path: zephyr-multidut-hands-on

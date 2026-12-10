@@ -1,0 +1,30 @@
+# Twister output
+twister-out*/
+
+# Build directories
+build/
+build-*/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+
+# West workspace
+.west/
+
+# Local hardware configuration
+hardware/hardware-map.yaml
+hardware/hardware-map.yml
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.swp
+*~

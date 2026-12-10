@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: Apache-2.0
+
+tests:
+  multidut.usb.enumeration:
+
+    platform_allow:
+      - esp32s3_devkitc/esp32s3/procpu
+
+    build: false
+
+    required_applications:
+      - application: sample.usbh.shell
+        path: ${ZEPHYR_BASE}/samples/subsys/usb/shell
+
+    harness: pytest
+
+    harness_config:
+      fixture:
+        - usb_host
+
+      pytest_root:
+        - pytest/test_shell.py
+
+      required_devices:
+        - application: sample.usbd.shell
+          path: ${ZEPHYR_BASE}/samples/subsys/usb/shell
+          fixture:
+            - usb_device

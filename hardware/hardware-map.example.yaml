@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: Apache-2.0
+
+- connected: true
+  id: "/dev/ttyACM0"
+  serial: "/dev/ttyACM0"
+  product: "ESP32-S3-DevKitC"
+  platform: esp32s3_devkitc/esp32s3/procpu
+  runner: esp32
+  serial_baud: 115200
+  flash_before: true
+  fixtures:
+    - usb_host
+
+- connected: true
+  id: "/dev/ttyACM1"
+  serial: "/dev/ttyACM1"
+  product: "ESP32-S3-DevKitC"
+  platform: esp32s3_devkitc/esp32s3/procpu
+  runner: esp32
+  serial_baud: 115200
+  flash_before: true
+  fixtures:
+    - usb_device
